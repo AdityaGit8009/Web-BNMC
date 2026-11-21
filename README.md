@@ -21,3 +21,7 @@ python -m http.server 8000
 | Admissions | [admission.html](admission.html) |
 
 The original filename for the principal's page is used throughout the site. Edit [style.css](style.css) for site styles. Bootstrap's [stylesheet](bootstrap.css) and [JavaScript bundle](bootstrap.bundle.min.js) are included locally.
+
+## Verify a page change
+
+Run `python tests/test_site.py` to check local links, unique IDs, current-page indicators, and carousel targets across the five pages. GitHub runs the same checks on pushes and pull requests.
