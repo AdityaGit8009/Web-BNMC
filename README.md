@@ -2,6 +2,8 @@
 
 A static, five-page college website for Badri Narayan Mukteshwar College, Barhiya. The home page includes news, image slides and student testimonials.
 
+[Open the live demo on Vercel](https://adityagit-bnmc-college.vercel.app)
+
 ## Local preview
 
 From the repository root, run the following command, then open [localhost on port 8000](http://localhost:8000/).
